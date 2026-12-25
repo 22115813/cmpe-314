@@ -3,26 +3,40 @@ Title: fall semster
 Class Group 1
 Team Members
 Description
-## Lab 2: Resource Allocation
+# FitTrack
 
-![Lab 2 Gantt chart](gantt-lab2.png)
+**Project Number:** 1  
+**Class Group:** 1
+
+## Team Members
+- Tawfig Malik (22115813): [GitHub profile](https://github.com/22115813)
+
+## Project Description
+FitTrack is a browser-based app for tracking workouts and viewing fitness progress.
+
+## Lab 1: Gantt Chart
+![Lab 1 Gantt chart](gantt-lab1.png)
+
+This chart shows a sample software project from 28 December 2026 to 25 February 2027, in working days. The critical path is shown in red.
+
+## Lab 2: Resource Allocation
+![Lab 2 Gantt chart](gantt-lab2%20(1).png)
 
 Alex (Project Manager) handles requirements and use cases and supports user acceptance testing. Jamie (Backend) does the architecture and backend, and Taylor (Frontend) does the UI and frontend; both share API integration and bug fixing. Morgan (QA) handles testing and documentation. Casey (DevOps) does setup, database design and deployment. Database design went to Casey because Jamie was busy with architecture at the same time.
-                                             ## Project Plan: FitTrack
 
+## Project Plan: FitTrack
 ![FitTrack Gantt chart](gantt-project.png)
 
-FitTrack is a browser-based fitness tracking app built with HTML, CSS, JavaScript, Chart.js and localStorage. The plan runs for 40 working days, from 28 December 2026 to 19 February 2027. I am the only team member (Tawfig Malik), so I do every role and the tasks run one after another.
+The plan runs for 40 working days, from 28 December 2026 to 19 February 2027. I am the only team member, so the tasks run one after another. Assumptions: work is Monday to Friday, holidays are not counted, and data is stored in the browser.
 
-Assumptions: work is Monday to Friday, holidays are not counted, and data is stored in the browser with no server.
- ## Lab 3: Use Case Diagrams
+## Lab 3: Use Case Diagrams
 
 ### Online Bookstore
 ![Bookstore use case diagram](usecase-bookstore.png)
 
 **Actors**
-- Customer: a visitor who searches and views books.
-- Registered Customer: a type of Customer with an account who can buy books.
+- Customer: searches and views books.
+- Registered Customer: a type of Customer who can buy books.
 - Administrator: manages books and orders.
 - Payment Gateway: external system that processes payments.
 - Email System: external system that sends emails.
