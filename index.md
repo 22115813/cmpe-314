@@ -1,8 +1,4 @@
-Project Number: 1
-Title: fall semster
-Class Group 1
-Team Members
-Description
+
 # FitTrack
 
 **Project Number:** 1  
